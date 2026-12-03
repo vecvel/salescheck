@@ -1,0 +1,3 @@
+New: a tablet layout. Sales, customers, products and Assistant chats show the list and the one you pick side by side, with a sidebar, and the app turns with your tablet.
+New: save a backup file with all your data, photos and settings, then restore it on any phone or tablet. Google Drive backups now save everything too.
+Also: small fixes and improvements.

@@ -1,0 +1,1334 @@
+{
+  "@@locale": "en",
+  "appTitle": "Salescheck",
+  "selectLanguage": "Select Language",
+  "chooseLanguageSubtitle": "Choose your preferred language for the app",
+  "continueButton": "Continue",
+  "welcomeToSalescheck": "Welcome to Salescheck",
+  "availableLanguages": "Available Languages",
+  "done": "Done",
+  "sales": "Sales",
+  "paid": "Paid",
+  "payLater": "Pay Later",
+  "today": "Today",
+  "weekly": "Weekly",
+  "monthly": "Monthly",
+  "completeHistory": "Complete History",
+  "dateRange": "Date Range",
+  "newSale": "New Sale",
+  "editSale": "Edit Sale",
+  "productAndPrice": "Product & Price",
+  "paymentAndCustomer": "Payment & Customer",
+  "photosAndNotes": "Photos & Notes",
+  "productInformation": "Product Information",
+  "productName": "Product Name",
+  "pricingAndProfit": "Pricing & Profit",
+  "costPrice": "Cost Price",
+  "sellingPrice": "Selling Price",
+  "discountPercent": "Discount (%)",
+  "finalPrice": "Final Price",
+  "calculatedProfit": "Calculated Profit",
+  "margin": "Margin",
+  "paymentDetails": "Payment Details",
+  "paymentStatus": "Payment Status",
+  "method": "Method",
+  "cash": "Cash",
+  "online": "Online",
+  "customerDetails": "Customer Details",
+  "customerName": "Customer Name",
+  "phoneNumber": "Phone Number",
+  "additionalInfo": "Additional Info",
+  "notes": "Notes",
+  "receiptPhotos": "Receipt / Product Photos",
+  "save": "Save",
+  "update": "Update",
+  "settings": "Settings",
+  "profile": "Profile",
+  "preferences": "Preferences",
+  "currency": "Currency",
+  "language": "Language",
+  "backupAndRestoration": "Backup & Restoration",
+  "googleDrive": "Google Drive",
+  "autoSync": "Auto-Sync",
+  "backupNow": "Backup Now",
+  "restoreData": "Restore Data",
+  "analytics": "Analytics",
+  "customers": "Customers",
+  "home": "Home",
+  "transactions": "Transactions",
+  "salesHistory": "Sales History",
+  "overview": "Overview",
+  "salesTrend": "Sales Trend",
+  "paymentMethods": "Payment Methods",
+  "recentSales": "Recent Sales",
+  "totalSales": "Total Sales",
+  "totalProfit": "Total Profit",
+  "outstandingAmount": "Outstanding Amount",
+  "noSalesFound": "No sales recorded yet.",
+  "sendReminder": "Send Reminder",
+  "enterProductName": "Enter a product name.",
+  "enterValidCostPrice": "Enter a valid cost price.",
+  "enterValidSellingPrice": "Enter a valid selling price.",
+  "enterCustomerNamePayLater": "Enter customer name for Pay Later.",
+  "enterCustomerPhonePayLater": "Enter customer phone for Pay Later.",
+  "phoneRequiredWithName": "Phone number is required when customer name is provided.",
+  "enterValidFinalPrice": "Final price must be a valid number.",
+  "enterCountryCode": "Enter country code (e.g. +91).",
+  "paymentMethod": "Payment Method",
+  "paymentReceived": "Payment received",
+  "customerOwesPayment": "Customer owes payment",
+  "physicalCurrency": "Physical currency",
+  "upiCardTransfer": "UPI, card, transfer",
+  "addPhoto": "Add Photo",
+  "gallery": "Gallery",
+  "chooseFromLibrary": "Choose from existing photo library",
+  "camera": "Camera",
+  "takeNewPhoto": "Take a new photo with camera",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "unknown": "Unknown",
+  "customer": "Customer",
+  "error": "Error: {message}",
+  "@error": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "required": "Required",
+  "deleted": "Deleted",
+  "saleDeleted": "Sale deleted",
+  "saved": "Saved",
+  "saleRecorded": "Sale recorded!",
+  "updated": "Updated",
+  "saleUpdated": "Sale updated!",
+  "confirmDeleteTitle": "Delete Sale?",
+  "confirmDeleteContent": "This action cannot be undone.",
+  "pricing": "Pricing",
+  "discount": "Discount",
+  "recordedOn": "Recorded on {dateTime}",
+  "@recordedOn": {
+    "placeholders": {
+      "dateTime": {
+        "type": "String"
+      }
+    }
+  },
+  "noSalesFoundForFilter": "No {filter} sales found",
+  "@noSalesFoundForFilter": {
+    "placeholders": {
+      "filter": {
+        "type": "String"
+      }
+    }
+  },
+  "loss": "Loss",
+  "profit": "Profit",
+  "count": "Count",
+  "updateSale": "Update Sale",
+  "searchCustomers": "Search customers...",
+  "noCustomersYet": "No customers yet",
+  "noCustomersSubtitle": "Customers with \"Pay Later\" sales\nwill appear here.",
+  "totalOutstanding": "Total Outstanding",
+  "due": "due",
+  "paidOff": "Paid Off",
+  "creditCleared": "Credit Cleared!",
+  "credit": "Credit",
+  "salesCount": "{count} sales",
+  "@salesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "totalSpent": "Total Spent",
+  "totalLoss": "Total Loss",
+  "yourProfit": "Your Profit",
+  "pending": "Pending",
+  "salesForThisCustomer": "Sales for this customer\nwill appear here.",
+  "exportPdf": "Export PDF",
+  "revenue": "Revenue",
+  "totalTransactions": "Total Transactions",
+  "profitTrend": "Profit Trend",
+  "top5": "Top 5",
+  "noDataForPeriod": "No data for {period}",
+  "@noDataForPeriod": {
+    "placeholders": {
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "salesRecordedInThisPeriod": "Sales recorded in this period\nwill appear here.",
+  "setProfileSubtitle": "Set your name and business name",
+  "chooseCurrencySubtitle": "Choose your transaction currency",
+  "connected": "Connected",
+  "disconnected": "Disconnected",
+  "lastSync": "Last synced: {dateTime}",
+  "@lastSync": {
+    "placeholders": {
+      "dateTime": {
+        "type": "String"
+      }
+    }
+  },
+  "syncFailed": "Sync failed",
+  "ownerName": "Owner Name",
+  "businessName": "Business Name",
+  "enterOwnerName": "Enter owner name",
+  "enterBusinessName": "Enter business name",
+  "connectedAs": "Connected as {email}",
+  "@connectedAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "connectToBackup": "Connect to backup your data",
+  "disconnectAccount": "Disconnect Google Account",
+  "currentInterval": "Current interval: {interval}",
+  "@currentInterval": {
+    "placeholders": {
+      "interval": {
+        "type": "String"
+      }
+    }
+  },
+  "uploadCurrentData": "Upload current data to Google Drive",
+  "chooseBackupToRestore": "Choose a backup to restore",
+  "autoSyncInterval": "Auto-Sync Interval",
+  "chooseBackupFrequency": "Choose how often your local data is backed up to Google Drive.",
+  "shopDetails": "Shop Details",
+  "shopDetailsSubtitle": "These details are used in payment reminders.",
+  "saveDetails": "Save Details",
+  "noBusinessName": "No business name added",
+  "status": "Status",
+  "optional": "Optional",
+  "enterName": "Enter name",
+  "phoneWhatsapp": "Phone / WhatsApp",
+  "notesHint": "Add any extra details...",
+  "photos": "Photos",
+  "saleSummary": "Sale Summary",
+  "product": "Product",
+  "next": "Next",
+  "estimatedProfit": "Estimated Profit",
+  "estimatedLoss": "Estimated Loss",
+  "searchSales": "Search sales...",
+  "records": "{count} records",
+  "@records": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addProductPhotos": "Add Product Photos",
+  "photoAttached": "{count} Photo Attached",
+  "@photoAttached": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "photosAttached": "{count} Photos Attached",
+  "@photosAttached": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "completeYourProfile": "Complete your profile",
+  "completeProfileSubtitle": "Add your details to personalize the reminder message.",
+  "yourName": "Your Name",
+  "businessNameOptional": "Business Name (Optional)",
+  "saveAndContinue": "Save & Continue",
+  "sendReminderTo": "Send Reminder to {name}",
+  "@sendReminderTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "outstandingAmountLabel": "{amount} outstanding",
+  "@outstandingAmountLabel": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "previewMessage": "Preview message",
+  "sendSms": "Send SMS",
+  "share": "Share",
+  "editOwnerDetails": "Edit owner details",
+  "pleaseEnterYourName": "Please enter your name",
+  "numberFormat": "Number Format",
+  "numberFormatHint": "How large amounts are shortened",
+  "numberFormatIndian": "Indian · K, L, Cr",
+  "numberFormatInternational": "International · K, M, B",
+  "numberFormatFullNote": "Amounts below 1,000 always show in full.",
+  "stepOfTotal": "Step {current} of {total}",
+  "@stepOfTotal": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "products": "Products",
+  "addProduct": "Add product",
+  "editProduct": "Edit product",
+  "deleteProduct": "Delete product",
+  "deleteProductConfirm": "Delete {name}? Past sales keep their records.",
+  "@deleteProductConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "productType": "Type",
+  "typeStock": "Track stock",
+  "typeStockHint": "Count units and deduct them on each sale",
+  "typeNonStock": "No stock",
+  "typeNonStockHint": "Sell without counting units",
+  "typeService": "Service",
+  "typeServiceHint": "Work or time, nothing to count",
+  "inStock": "In stock",
+  "unit": "Unit",
+  "stockLeft": "{qty} {unit} in stock",
+  "@stockLeft": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "notTracked": "Not tracked",
+  "lowStock": "Low stock",
+  "outOfStock": "Out of stock",
+  "belowZero": "Below zero",
+  "lowStockAlertAt": "Low-stock alert at",
+  "whenStockRunsOut": "When stock runs out",
+  "useDefault": "Use default",
+  "ruleAllow": "Warn and allow",
+  "ruleAllowHint": "Record the sale; stock can go below zero",
+  "ruleBlock": "Block sale",
+  "ruleBlockHint": "Stop sales beyond what's in stock",
+  "keepInReserve": "Keep in reserve",
+  "reserveHint": "Units that can't be sold when blocking",
+  "stockRules": "Stock rules",
+  "stockSettings": "Stock settings",
+  "defaultLowStock": "Default low-stock alert",
+  "defaultReserve": "Default reserve",
+  "showLowStockOnHome": "Show low-stock card on Home",
+  "trackStockByDefault": "New products track stock",
+  "stockSettingsHint": "Set stock rules here",
+  "productNameExists": "A product with this name already exists.",
+  "searchProducts": "Search products...",
+  "noProductsYet": "No products yet",
+  "addProductsInTab": "Add products in the Products tab",
+  "addFromProducts": "Add from products",
+  "addAnotherItem": "Add another item",
+  "addItemManually": "Add item manually",
+  "selectProducts": "Select products",
+  "addItems": "{count, plural, =1{Add 1 item} other{Add {count} items}}",
+  "@addItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "items": "Items",
+  "itemsCount": "{count, plural, =1{1 item} other{{count} items}}",
+  "@itemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dueSalesCount": "{count, plural, =1{1 sale} other{{count} sales}}",
+  "@dueSalesCount": {
+    "description": "Under a customer's due amount: how many sales are still unpaid.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "moreItems": "{name} +{count} more",
+  "@moreItems": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quantity": "Quantity",
+  "unitPrice": "Unit price",
+  "unitCost": "Unit cost",
+  "itemDiscount": "Item discount (%)",
+  "subtotal": "Subtotal",
+  "saleDiscount": "Sale discount (%)",
+  "total": "Total",
+  "remove": "Remove",
+  "onlyLeft": "Only {qty} left",
+  "@onlyLeft": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "notEnoughStock": "Not enough stock for {name}",
+  "@notEnoughStock": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "notEnoughStockShort": "Not enough stock",
+  "goesBelowZero": "{name} will go below zero",
+  "@goesBelowZero": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "nowLowOnStock": "{name} is low on stock",
+  "@nowLowOnStock": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "lowStockCard": "{count, plural, =1{1 product low on stock} other{{count} products low on stock}}",
+  "@lowStockCard": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "stockValue": "Stock value",
+  "addStock": "Add stock",
+  "services": "Services",
+  "topProducts": "Top products",
+  "soldCount": "{qty} sold",
+  "@soldCount": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "itemsAndPrice": "Items & Price",
+  "selectPeriod": "Select Period",
+  "selectStartEndDates": "Select start and end dates",
+  "pickSpecificDate": "Pick a Specific Date",
+  "viewSalesForDay": "View sales for a single day",
+  "showCompleteHistory": "Show complete sales history across time",
+  "analyticsForDay": "See analytics for a single day",
+  "analyticsAllTime": "See analytics across all time",
+  "business": "Business",
+  "businessSubtitle": "Shop profile, purchases and expenses",
+  "shopProfile": "Shop profile",
+  "shopProfileSubtitle": "Address, GSTIN, UPI and invoice numbers",
+  "purchases": "Purchases",
+  "purchasesSubtitle": "Stock bought from suppliers",
+  "expenses": "Expenses",
+  "expensesSubtitle": "Rent, salary and other costs",
+  "barcode": "Barcode",
+  "scanBarcode": "Scan barcode",
+  "barcodeExists": "Another product already uses this barcode.",
+  "addCustomer": "Add customer",
+  "editCustomer": "Edit customer",
+  "newCustomer": "New customer",
+  "customerTypeIndividual": "Individual",
+  "customerTypeBusiness": "Business",
+  "contactPerson": "Contact person",
+  "gstin": "GSTIN",
+  "pan": "PAN",
+  "emailLabel": "Email",
+  "billingAddress": "Billing address",
+  "shippingAddress": "Shipping address",
+  "addressLine1": "Address line 1",
+  "addressLine2": "Address line 2",
+  "city": "City",
+  "stateLabel": "State",
+  "selectState": "Select state",
+  "searchStates": "Search states...",
+  "pinCode": "PIN code",
+  "shippingSameAsBilling": "Shipping same as billing",
+  "openingBalance": "Opening balance",
+  "openingBalanceHint": "Amount they already owe you",
+  "enterCustomerName": "Enter a name.",
+  "enterPhoneNumber": "Enter a phone number.",
+  "invalidPhone": "Enter a valid phone number.",
+  "phoneExists": "{name} already has this number.",
+  "@phoneExists": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "openExisting": "Open existing",
+  "invalidGstin": "Enter a valid 15-character GSTIN.",
+  "invalidPan": "Enter a valid PAN (e.g. ABCDE1234F).",
+  "invalidEmail": "Enter a valid email address.",
+  "invalidPinCode": "Enter a valid 6-digit PIN code.",
+  "invalidAmount": "Enter a valid amount.",
+  "gstinAutofillHint": "A valid GSTIN fills in PAN and state",
+  "deleteCustomer": "Delete customer",
+  "deleteCustomerConfirm": "Delete {name}? This can't be undone.",
+  "@deleteCustomerConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "archiveCustomer": "Archive customer",
+  "archiveCustomerConfirm": "{name} has sales or payments, so they will be archived: hidden from your customer list, with their sales and payments kept.",
+  "@archiveCustomerConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "archive": "Archive",
+  "customerArchived": "Customer archived",
+  "chooseCustomer": "Choose customer",
+  "walkInHint": "Leave empty for a walk-in sale",
+  "selectCustomerPayLater": "Choose a customer for Pay Later.",
+  "changeLabel": "Change",
+  "removeCustomer": "Remove customer",
+  "customerExistsSelected": "{name} already has this number, so they were selected.",
+  "@customerExistsSelected": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callCustomer": "Call",
+  "amountDueShort": "{amount} due",
+  "@amountDueShort": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "receivePayment": "Receive payment",
+  "remind": "Remind",
+  "statement": "Statement",
+  "amountDueTitle": "Amount due",
+  "includesOpeningBalance": "Includes opening balance {amount}",
+  "@includesOpeningBalance": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsTitle": "Payments",
+  "paymentsCount": "{count, plural, =1{1 payment} other{{count} payments}}",
+  "@paymentsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "showAll": "Show all",
+  "showLess": "Show less",
+  "deletePayment": "Delete payment",
+  "deletePaymentConfirm": "Delete this payment of {amount}? That amount will be due again.",
+  "@deletePaymentConfirm": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentDeleted": "Payment deleted",
+  "paymentAmount": "Amount",
+  "paymentDate": "Date",
+  "paymentNote": "Note",
+  "paymentNoteHint": "e.g. cheque number, who paid",
+  "enterValidAmount": "Enter an amount greater than zero.",
+  "amountMoreThanDue": "Cannot be more than the due amount {amount}.",
+  "@amountMoreThanDue": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentRecorded": "Payment received",
+  "allocationClears": "Clears {items}",
+  "@allocationClears": {
+    "placeholders": {
+      "items": {
+        "type": "String"
+      }
+    }
+  },
+  "allocationPartial": "{amount} towards {item}",
+  "@allocationPartial": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "item": {
+        "type": "String"
+      }
+    }
+  },
+  "saleOfDate": "Sale of {date}",
+  "@saleOfDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "statementDaySubtitle": "Transactions on a single day",
+  "statementAllSubtitle": "Every transaction from the start",
+  "statementFailed": "Could not create the statement.",
+  "paidNow": "Paid now",
+  "paidNowHint": "Part paid today; the rest stays due",
+  "paidNowTooHigh": "Paid now must be less than the final price. Choose Paid instead.",
+  "paidNowInvalid": "Enter a valid paid now amount.",
+  "paidSoFar": "Paid so far",
+  "remainingDue": "Remaining due",
+  "remainingRecordedAsPayment": "{amount} will be recorded as a payment received today.",
+  "@remainingRecordedAsPayment": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderMessage": "Hello {customer}, your current outstanding balance at {business} is {amount}. Please clear it at your earliest convenience. Thanks, {owner}",
+  "@reminderMessage": {
+    "placeholders": {
+      "customer": {
+        "type": "String"
+      },
+      "business": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "owner": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderMessageForItem": "Hello {customer}, your current outstanding balance at {business} is {amount} for \"{item}\". Please clear it at your earliest convenience. Thanks, {owner}",
+  "@reminderMessageForItem": {
+    "placeholders": {
+      "customer": {
+        "type": "String"
+      },
+      "business": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "item": {
+        "type": "String"
+      },
+      "owner": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderOwnersBusiness": "{owner}'s Business",
+  "@reminderOwnersBusiness": {
+    "placeholders": {
+      "owner": {
+        "type": "String"
+      }
+    }
+  },
+  "payViaUpiLine": "Pay via UPI: {link}",
+  "@payViaUpiLine": {
+    "placeholders": {
+      "link": {
+        "type": "String"
+      }
+    }
+  },
+  "addressLabel": "Address",
+  "notSet": "Not set",
+  "gstSection": "GST",
+  "gstinStateHint": "State is filled in from the GSTIN.",
+  "upiId": "UPI ID",
+  "invalidUpiId": "Enter a UPI ID like name@bank.",
+  "invoiceSettings": "Payments & invoices",
+  "invoicePrefix": "Invoice prefix",
+  "nextInvoiceNumber": "Next invoice number",
+  "nextInvoiceHint": "Goes up by one with each new sale.",
+  "shopProfileSaved": "Shop profile saved",
+  "gstRate": "GST rate",
+  "hsnCode": "HSN code",
+  "sacCode": "SAC code",
+  "invalidHsnCode": "Use 4 to 8 digits.",
+  "gstRatePercent": "GST {rate}%",
+  "@gstRatePercent": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "shareInvoice": "Share invoice",
+  "invoiceFailed": "Couldn't create the invoice.",
+  "newPurchase": "New purchase",
+  "purchaseDetails": "Purchase details",
+  "purchaseSupplierName": "Supplier name",
+  "purchaseSupplierPhone": "Supplier phone",
+  "purchaseBillNumber": "Bill number",
+  "purchaseBillNo": "Bill {number}",
+  "@purchaseBillNo": {
+    "description": "Purchase row detail: the supplier's bill number.",
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "purchaseNoSupplier": "No supplier",
+  "purchaseAddItem": "Add item",
+  "purchaseAddNamed": "Add \"{name}\" as a new item",
+  "@purchaseAddNamed": {
+    "description": "Product search in the purchase form: add the typed name as an item not linked to a product.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "purchaseItemsRequired": "Add at least one item with a quantity.",
+  "purchaseUpdateCost": "Update product cost price",
+  "purchaseUpdateCostHint": "Products get this bill's unit cost as their cost price",
+  "purchaseSaved": "Purchase saved",
+  "deletePurchaseTitle": "Delete purchase?",
+  "deletePurchaseMessage": "Stock added by this purchase will be taken back out.",
+  "recordDate": "Date",
+  "newExpense": "New expense",
+  "editExpense": "Edit expense",
+  "expenseAmount": "Amount",
+  "expenseCategory": "Category",
+  "expenseEnterAmount": "Enter an amount above zero.",
+  "deleteExpenseTitle": "Delete expense?",
+  "deleteExpenseMessage": "This expense will be removed from your records.",
+  "expenseRent": "Rent",
+  "expenseSalary": "Salary",
+  "expenseTransport": "Transport",
+  "expenseElectricity": "Electricity",
+  "expenseSupplies": "Supplies",
+  "expenseOther": "Other",
+  "previousMonth": "Previous month",
+  "nextMonth": "Next month",
+  "netProfit": "Net profit",
+  "barcodeNotFound": "No product with this barcode",
+  "barcodeScanHint": "Point the camera at a barcode",
+  "cameraAccessNeeded": "Camera access needed",
+  "cameraAccessBody": "Allow camera access in Settings to scan barcodes.",
+  "openSettings": "Open Settings",
+  "scannerUnavailable": "Scanning is not available on this device.",
+  "flashlight": "Flashlight",
+  "barcodeAdded": "{name} added",
+  "@barcodeAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "assistant": "Assistant",
+  "aiProviderSection": "Provider",
+  "aiYourProviders": "Your providers",
+  "aiAddProvider": "Add provider",
+  "aiEditProvider": "Edit provider",
+  "aiKeysStoredSafely": "API keys are kept securely on this phone and are never backed up.",
+  "aiNoModel": "No model chosen",
+  "aiProviderName": "Name",
+  "aiProviderNameHint": "My server",
+  "aiEndpoint": "Endpoint",
+  "aiEndpointInvalid": "Enter a full address starting with https://",
+  "aiCustomEndpointWarning": "Your shop data used by the assistant is sent to this address. Only use one you trust.",
+  "aiApiKey": "API key",
+  "aiApiKeyHint": "Paste your API key",
+  "aiApiKeyKept": "Saved. Leave empty to keep it.",
+  "aiGetKey": "Get a key",
+  "aiModel": "Model",
+  "aiModelHint": "Choose or type a model",
+  "aiLoadModels": "Load",
+  "aiChooseModel": "Choose a model",
+  "aiNoModelsFound": "No models found for this key.",
+  "aiSearchModels": "Search models",
+  "aiTest": "Check connection",
+  "aiTesting": "Checking…",
+  "aiTestReady": "Connected. This model can use the assistant's actions.",
+  "aiTestNoTools": "Connected, but this model can't use the assistant's actions. Choose another model.",
+  "aiErrorAuth": "The API key was rejected.",
+  "aiErrorRateLimit": "Too many requests or no credit left on this key.",
+  "aiErrorModel": "This model isn't available for this key.",
+  "aiErrorNetwork": "Couldn't connect. Check the internet and the endpoint.",
+  "aiErrorOther": "The provider returned an error: {message}",
+  "@aiErrorOther": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "aiDeleteProvider": "Delete provider",
+  "aiDeleteProviderMessage": "{name} and its API key will be removed from this phone.",
+  "@aiDeleteProviderMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "aiProviderOpenRouterHint": "Many models with one key",
+  "aiProviderCustomHint": "Any OpenAI-compatible endpoint",
+  "aiChooseProvider": "Choose a provider",
+  "assistantInputHint": "Ask about sales, dues or stock",
+  "assistantListening": "Listening…",
+  "assistantDecideFirst": "Confirm or cancel above first",
+  "assistantSend": "Send",
+  "assistantSpeak": "Speak",
+  "assistantStopListening": "Stop listening",
+  "assistantThinking": "Thinking",
+  "assistantConfirm": "Confirm",
+  "assistantConfirmed": "Confirmed",
+  "assistantCancelled": "Cancelled",
+  "assistantTryAgain": "Try again",
+  "assistantNotSetUp": "Choose an AI provider to start.",
+  "assistantChooseProvider": "Choose AI provider",
+  "assistantAiSettings": "AI settings",
+  "premiumTitle": "Salescheck Premium",
+  "premiumRowSubtitle": "AI chat with your own AI provider",
+  "premiumActive": "Active",
+  "premiumHeadline": "Get more from Salescheck",
+  "premiumSubhead": "An AI assistant for your shop.",
+  "premiumBenefitAssistant": "Ask about your sales, dues and stock in chat",
+  "premiumMonthly": "Monthly",
+  "premiumYearly": "Yearly",
+  "premiumPerMonth": "{price} / month",
+  "@premiumPerMonth": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "premiumPerYear": "{price} / year",
+  "@premiumPerYear": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "premiumSave": "Save {percent}%",
+  "@premiumSave": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "premiumSubscribe": "Subscribe",
+  "premiumRestore": "Restore purchases",
+  "premiumRestored": "Premium restored.",
+  "premiumNothingToRestore": "No Premium subscription was found for this store account.",
+  "premiumWelcome": "Welcome to Premium!",
+  "premiumPending": "Waiting for the store to confirm your payment.",
+  "premiumPurchaseFailed": "The purchase didn't go through. You haven't been charged.",
+  "premiumAlreadyOwned": "This store account already has Premium. Tap Restore purchases.",
+  "premiumUnconfirmed": "We couldn't confirm the purchase yet. If you were charged, tap Restore purchases.",
+  "premiumRestoreFailed": "Couldn't reach the store. Check your internet and try again.",
+  "premiumNotOnDevice": "Premium isn't available on this device.",
+  "premiumUnavailable": "Premium isn't available right now. Check your internet and try again.",
+  "premiumYouAreOn": "You're on Premium",
+  "premiumRenewsOn": "Renews on {date}",
+  "@premiumRenewsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "premiumEndsOn": "Ends on {date}",
+  "@premiumEndsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "premiumManage": "Manage subscription",
+  "premiumLegalApple": "Payment is charged to your Apple ID. The subscription renews automatically unless you cancel it at least 24 hours before the end of the period. Manage or cancel it in your App Store account settings.",
+  "premiumLegalGoogle": "Payment is charged to your Google Play account. The subscription renews automatically until you cancel it. Manage or cancel it in Google Play.",
+  "premiumPrivacy": "Privacy Policy",
+  "premiumTerms": "Terms of Use",
+  "assistantUpgradePremium": "Upgrade to Premium",
+  "assistantMicDenied": "Allow the microphone in Settings to speak to the Assistant.",
+  "assistantSpeechUnavailable": "Speaking isn't available on this phone.",
+  "aiPayment": "Payment",
+  "aiAmount": "Amount",
+  "aiDue": "Due",
+  "aiDueNow": "Due now",
+  "aiDueAfter": "Due after",
+  "aiWalkIn": "Walk-in customer",
+  "aiStockLeft": "{product}: only {left} left",
+  "@aiStockLeft": {
+    "placeholders": {
+      "product": {
+        "type": "String"
+      },
+      "left": {
+        "type": "String"
+      }
+    }
+  },
+  "aiBelowZero": "{product} will go below zero",
+  "@aiBelowZero": {
+    "placeholders": {
+      "product": {
+        "type": "String"
+      }
+    }
+  },
+  "assistantSettingsTitle": "Assistant settings",
+  "assistantHistorySection": "Chat history",
+  "assistantKeepHistory": "Keep chat history",
+  "assistantKeepHistoryHint": "Saved on this phone only, not in backups.",
+  "assistantStopSavingTitle": "Stop saving chats?",
+  "assistantStopSavingMessage": "New chats won't be saved. Delete the chats already saved on this phone too?",
+  "assistantKeepSaved": "Keep them",
+  "assistantDeleteSaved": "Delete chats",
+  "assistantChats": "Chats",
+  "assistantNewChat": "New chat",
+  "assistantExpired": "Expired: nothing was changed",
+  "assistantSelect": "Select",
+  "assistantSelectAll": "Select all",
+  "assistantDeselectAll": "Deselect all",
+  "assistantSearchChats": "Search chats",
+  "assistantDeleteChatsMessage": "They'll be removed from this phone. This can't be undone.",
+  "assistantDeleteAllChats": "Delete all chats",
+  "assistantDeleteAllChatsTitle": "Delete all chats?",
+  "yesterday": "Yesterday",
+  "assistantSelectedCount": "{count} selected",
+  "@assistantSelectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "assistantDeleteChatsTitle": "{count, plural, =1{Delete 1 chat?} other{Delete {count} chats?}}",
+  "@assistantDeleteChatsTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "autoSyncOff": "Off",
+  "autoSyncDaily": "Daily",
+  "autoSyncOffHint": "Never back up automatically",
+  "autoSyncDailyHint": "Back up every day",
+  "autoSyncWeeklyHint": "Back up once a week",
+  "autoSyncMonthlyHint": "Back up once a month",
+  "selectCurrency": "Select Currency",
+  "currencyInr": "Indian Rupee",
+  "currencyUsd": "US Dollar",
+  "settingsUpdated": "Settings updated",
+  "chooseBackup": "Choose Backup",
+  "success": "Success",
+  "unknownDate": "Unknown date",
+  "currencyChangedTo": "Currency changed to {code}",
+  "@currencyChangedTo": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "aiProdAdjustStock": "Adjust stock",
+  "aiProdArchiveProduct": "Archive product",
+  "aiProdChangePrices": "Change prices",
+  "aiProdName": "Name",
+  "aiProdHsnCode": "HSN/SAC code",
+  "aiProdStock": "Stock",
+  "aiProdChange": "Change",
+  "aiProdReason": "Reason",
+  "aiProdPrice": "Price",
+  "aiProdRoundTo": "Round to",
+  "aiProdWhatHappens": "What happens",
+  "aiProdNone": "None",
+  "aiProdWillArchive": "Archived: hidden from the catalogue, past records keep it",
+  "aiProdWillDelete": "Deleted for good (never used in a sale or purchase)",
+  "aiProdWillDeleteOrArchive": "Deleted, or archived if a purchase uses it",
+  "aiProdFromTo": "{from} → {to}",
+  "@aiProdFromTo": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "aiProdPercent": "{rate}%",
+  "@aiProdPercent": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "aiProdQtyWithUnit": "{qty} {unit}",
+  "@aiProdQtyWithUnit": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "aiProdSellingBelowCost": "{product} sells for less than it costs",
+  "@aiProdSellingBelowCost": {
+    "placeholders": {
+      "product": {
+        "type": "String"
+      }
+    }
+  },
+  "aiProdMoreProducts": "{count, plural, =1{+1 more} other{+{count} more}}",
+  "@aiProdMoreProducts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiReportCustomerDuesTitle": "Customer dues",
+  "aiReportFileNameRange": "{title} {from} to {to}",
+  "@aiReportFileNameRange": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "aiReportFileNameOn": "{title} {date}",
+  "@aiReportFileNameOn": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "aiReportPeriod": "Period",
+  "aiReportAsOf": "As of",
+  "aiReportGeneratedOn": "Generated on",
+  "aiReportDateRange": "{from} to {to}",
+  "@aiReportDateRange": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "aiReportPageOf": "Page {page} of {pages}",
+  "@aiReportPageOf": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "pages": {
+        "type": "int"
+      }
+    }
+  },
+  "aiReportNoRows": "Nothing to show.",
+  "aiReportTotals": "Totals",
+  "aiReportCollected": "Collected",
+  "aiReportStillDue": "Still due",
+  "aiReportStockValue": "Stock value (at cost)",
+  "aiReportTotalSpent": "Total spent",
+  "aiReportInvoice": "Invoice",
+  "aiReportPhone": "Phone",
+  "aiReportPaid": "Paid",
+  "aiReportDueSales": "Unpaid sales",
+  "aiReportLastSale": "Last sale",
+  "aiReportGstRate": "GST %",
+  "aiReportHsnCode": "HSN/SAC",
+  "aiReportBillNo": "Bill no.",
+  "aiReportItemLine": "{name} x {quantity}",
+  "@aiReportItemLine": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "quantity": {
+        "type": "String"
+      }
+    }
+  },
+  "aiBizUpdateProfile": "Update shop profile",
+  "aiBizStateFromGstin": "State set from the GSTIN: {state}",
+  "@aiBizStateFromGstin": {
+    "placeholders": {
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "aiRecCustomerType": "Type",
+  "aiRecSupplier": "Supplier",
+  "aiRecYes": "Yes",
+  "aiRecNo": "No",
+  "aiRecItemLine": "{qty} × {item}",
+  "@aiRecItemLine": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      },
+      "item": {
+        "type": "String"
+      }
+    }
+  },
+  "aiRecEachCost": "{unitCost} each · {lineTotal}",
+  "@aiRecEachCost": {
+    "placeholders": {
+      "unitCost": {
+        "type": "String"
+      },
+      "lineTotal": {
+        "type": "String"
+      }
+    }
+  },
+  "aiRecStockOf": "{product} stock",
+  "@aiRecStockOf": {
+    "placeholders": {
+      "product": {
+        "type": "String"
+      }
+    }
+  },
+  "aiRecCostPriceOf": "{product} cost price",
+  "@aiRecCostPriceOf": {
+    "placeholders": {
+      "product": {
+        "type": "String"
+      }
+    }
+  },
+  "aiRecToday": "{date} (today)",
+  "@aiRecToday": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "aiRecNotInCatalogue": "Not in your products, so no stock changes: {items}",
+  "@aiRecNotInCatalogue": {
+    "placeholders": {
+      "items": {
+        "type": "String"
+      }
+    }
+  },
+  "aiFilePdf": "PDF",
+  "aiFileSheet": "Sheet",
+  "aiFileGone": "No longer on this phone",
+  "aiFileShareFailed": "Couldn't share the file.",
+  "backupFileTitle": "Save backup file",
+  "backupFileSubtitle": "All your data in one file. Keep it private.",
+  "restoreFileTitle": "Restore from file",
+  "restoreFileSubtitle": "Open a Salescheck backup file",
+  "restoreConfirmTitle": "Replace all data?",
+  "restoreConfirmHint": "Everything in Salescheck will be replaced with this backup.",
+  "restoreBackupFrom": "Backup from {date}",
+  "@restoreBackupFrom": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "restoreReplaceAction": "Replace my data",
+  "backupPreparing": "Preparing backup…",
+  "backupRestoring": "Restoring…",
+  "backupRestored": "Your data is restored.",
+  "backupNotValid": "This file isn't a Salescheck backup.",
+  "backupNeedsUpdate": "This backup is from a newer version of Salescheck. Update the app, then try again.",
+  "backupFailed": "Couldn't make the backup.",
+  "restoreFailed": "Couldn't restore. Your data is unchanged.",
+  "paneSelectSale": "Select a sale to see its details.",
+  "paneSelectCustomer": "Select a customer to see their sales and dues.",
+  "paneSelectProduct": "Select a product to edit it.",
+  "premiumBenefitOwnKey": "Use your own AI provider: Gemini, ChatGPT, Claude and more",
+  "premiumBenefitPrivate": "Your key stays on this device. Chats go straight to your provider.",
+  "assistantPremiumRequired": "AI chat is part of Salescheck Premium.",
+  "aiChatTitle": "AI chat",
+  "aiChatLocked": "Included with Premium",
+  "bulkMenuLabel": "Import and export",
+  "bulkImport": "Import from a sheet",
+  "bulkImportHint": "Add or update from a CSV file (Excel or Google Sheets)",
+  "bulkImportSalesHint": "Add past sales from a CSV file. Stock doesn't change.",
+  "bulkTemplate": "Download template",
+  "bulkTemplateHint": "A CSV with the columns to fill in, and examples",
+  "bulkExport": "Export",
+  "bulkExportHint": "Everything as a CSV file you can open in Excel",
+  "bulkSaved": "Saved.",
+  "bulkSaveFailed": "Couldn't save the file.",
+  "bulkReadFailed": "Couldn't read this file. Save it as CSV and try again.",
+  "bulkPreviewTitle": "Ready to import",
+  "bulkNothing": "Nothing to import from this file.",
+  "bulkWillAdd": "{count} new",
+  "@bulkWillAdd": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bulkWillUpdate": "{count} updated",
+  "@bulkWillUpdate": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bulkUnchanged": "{count} already in the app",
+  "@bulkUnchanged": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bulkSkipped": "{count, plural, =1{1 row skipped} other{{count} rows skipped}}",
+  "@bulkSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bulkImportButton": "Import",
+  "bulkImported": "Imported {count}.",
+  "@bulkImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bulkSomeFailed": "{count, plural, =1{1 row couldn't be saved.} other{{count} rows couldn't be saved.}}",
+  "@bulkSomeFailed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bulkIssueRow": "Row {line}: {problem}",
+  "@bulkIssueRow": {
+    "placeholders": {
+      "line": {
+        "type": "int"
+      },
+      "problem": {
+        "type": "String"
+      }
+    }
+  },
+  "bulkIssueNoHeader": "The first row needs the column names from the template.",
+  "bulkIssueMissingName": "name is empty",
+  "bulkIssueMissingPhone": "phone is missing",
+  "bulkIssueMissingItem": "item is empty",
+  "bulkIssueBadNumber": "{column} isn't a number",
+  "@bulkIssueBadNumber": {
+    "placeholders": {
+      "column": {
+        "type": "String"
+      }
+    }
+  },
+  "bulkIssueBadDate": "date not understood (write it as 2026-11-13)",
+  "bulkIssuePayLaterPhone": "pay later needs the customer’s phone",
+  "bulkIssueDuplicate": "repeats an earlier row or an existing name",
+  "bulkIssueBarcode": "barcode belongs to another product",
+  "bulkIssueFailed": "couldn't be saved",
+  "appUpdateAvailableTitle": "Update available",
+  "appUpdateAvailableMessage": "A new version of Salescheck is ready.",
+  "appUpdateVersion": "Version {version}",
+  "@appUpdateVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "appUpdateAction": "Update",
+  "appUpdateLater": "Later",
+  "appUpdateDownloadedTitle": "Update downloaded",
+  "appUpdateDownloadedMessage": "Restart Salescheck to finish updating.",
+  "appUpdateRestart": "Restart"
+}

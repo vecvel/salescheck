@@ -1,0 +1,4 @@
+New: AI chat in Salescheck Premium now works with your own AI provider: Gemini, ChatGPT, Claude, Grok, OpenRouter or any OpenAI-compatible one. Your key stays on your device.
+Changed: AI credits and credit packs are gone.
+New: updates download inside the app from Google Play.
+Also: cleaner bottom bars and small fixes.

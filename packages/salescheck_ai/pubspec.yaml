@@ -1,0 +1,17 @@
+name: salescheck_ai
+description: >-
+  Salescheck's AI engine: one chat format with tool calling, adapters for
+  OpenAI-compatible providers, Claude and Gemini, and an engine loop where
+  reads run directly and writes wait for the user's confirmation.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  dio: ^5.8.0+1
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0

@@ -1,0 +1,5 @@
+app_identifier("com.vecvel.salescheck")
+apple_id(ENV["APPLE_ID"]) if ENV["APPLE_ID"]
+team_id("63LNPXAB49")
+itc_team_id("129094414")
+

@@ -1,0 +1,3 @@
+New: AI chat is now part of Salescheck Premium, with 5 free AI credits every day. Buy credit packs any time (they never expire), or use your own AI key.
+New: import and export products, customers and sales as CSV files for Excel or Google Sheets, with a template to fill in.
+Also: small fixes and improvements.

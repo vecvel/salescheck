@@ -1,0 +1,60 @@
+default_platform(:android)
+
+platform :android do
+  desc "Submit a new Production Build to Google Play production track"
+  lane :production do |options|
+    unless options[:skip_build]
+      # Premium needs the RevenueCat public SDK keys in the build.
+      keys = File.expand_path("../../revenuecat.json", __dir__)
+      UI.user_error!("Missing revenuecat.json (copy revenuecat.example.json and fill in the RevenueCat public SDK keys)") unless File.exist?(keys)
+      sh("cd ../.. && flutter build appbundle --release --dart-define-from-file=revenuecat.json")
+    end
+
+    aab_path = File.expand_path("../../build/app/outputs/bundle/release/app-release.aab", __dir__)
+    UI.user_error!("Could not find built .aab in build/app/outputs/bundle/release/") unless File.exist?(aab_path)
+
+    upload_to_play_store(
+      track: 'production',
+      release_status: 'completed',
+      skip_upload_apk: true,
+      skip_upload_aab: false,
+      skip_upload_changelogs: false,
+      skip_upload_metadata: false,
+      skip_upload_images: false,
+      skip_upload_screenshots: false,
+      aab: aab_path,
+      metadata_path: "./fastlane/metadata/android"
+    )
+  end
+
+  desc "Upload metadata, images and screenshots only"
+  lane :metadata do
+    upload_to_play_store(
+      track: 'production',
+      release_status: 'completed',
+      skip_upload_apk: true,
+      skip_upload_aab: true,
+      skip_upload_changelogs: true,
+      skip_upload_metadata: false,
+      skip_upload_images: false,
+      skip_upload_screenshots: false,
+      metadata_path: "./fastlane/metadata/android"
+    )
+  end
+
+  desc "Upload images only (feature graphic and icon)"
+  lane :images do
+    upload_to_play_store(
+      track: 'production',
+      release_status: 'completed',
+      skip_upload_apk: true,
+      skip_upload_aab: true,
+      skip_upload_changelogs: true,
+      skip_upload_metadata: true,
+      skip_upload_images: false,
+      skip_upload_screenshots: true,
+      metadata_path: "./fastlane/metadata/android"
+    )
+  end
+end
+
