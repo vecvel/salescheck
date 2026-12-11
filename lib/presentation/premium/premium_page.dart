@@ -400,8 +400,7 @@ class _Benefits extends StatelessWidget {
       ),
       (
         AppIcons.sliders,
-        l10n?.premiumBenefitOwnKey ??
-            'Use your own AI provider: Gemini, ChatGPT, Claude and more',
+        l10n?.premiumBenefitOwnKey ?? 'Use your own AI provider',
       ),
       (
         AppIcons.info,

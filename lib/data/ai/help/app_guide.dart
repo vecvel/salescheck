@@ -204,7 +204,7 @@ const salescheckGuide = <AppHelpArticle>[
     keywords: ['assistant', 'ai', 'chat', 'voice', 'speak', 'mic', 'provider', 'api key', 'premium', 'chat history', 'confirm'],
     body:
         'Open it with the Assistant button on Home\'s header. Type or tap the mic to speak. Questions are answered straight away; a change (sale, customer, payment) shows a card and only happens when you tap "Confirm".\n'
-        'AI chat is part of Salescheck Premium and uses your own AI provider and API key (Gemini, ChatGPT, Claude, Grok, OpenRouter or any OpenAI-compatible one). The key stays on this device and chats go straight to that provider.\n'
+        'AI chat is part of Salescheck Premium and uses your own AI provider and API key. The key stays on this device and chats go straight to that provider.\n'
         'The sliders button opens "Assistant settings": "Your providers" ("Add provider", or tap one to use it) and "Chat history" ("Keep chat history", "Delete all chats"). The clock button opens saved chats; the pencil starts a new chat.',
   ),
 ];

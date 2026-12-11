@@ -53,9 +53,7 @@ stays on the device.
   any device.
 - **AI chat** (Premium): ask about sales, dues and stock by typing or speaking,
   and add sales, customers or payments after you confirm. It uses your own AI
-  provider and key (Gemini, ChatGPT, Claude, Grok, OpenRouter or any
-  OpenAI-compatible endpoint); chats go straight from the device to that
-  provider.
+  provider and key; chats go straight from the device to that provider.
 - **Layouts** for phones, tablets (list and detail side by side) and the Mac.
 
 ## Download

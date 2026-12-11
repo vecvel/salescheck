@@ -613,7 +613,7 @@
   "paneSelectSale": "বিৱৰণ চাবলৈ এটা বিক্ৰী বাছক।",
   "paneSelectCustomer": "বিক্ৰী আৰু বাকী চাবলৈ এজন গ্ৰাহক বাছক।",
   "paneSelectProduct": "সলনি কৰিবলৈ এটা সামগ্ৰী বাছক।",
-  "premiumBenefitOwnKey": "নিজৰ AI প্ৰ’ভাইডাৰ ব্যৱহাৰ কৰক: Gemini, ChatGPT, Claude আৰু অধিক",
+  "premiumBenefitOwnKey": "নিজৰ AI প্ৰ’ভাইডাৰ ব্যৱহাৰ কৰক",
   "premiumBenefitPrivate": "আপোনাৰ key এই ডিভাইচতে থাকে। চেট পোনপটীয়াকৈ আপোনাৰ প্ৰ’ভাইডাৰলৈ যায়।",
   "assistantPremiumRequired": "AI চেট Salescheck Premium-ৰ অংশ।",
   "aiChatTitle": "AI চেট",

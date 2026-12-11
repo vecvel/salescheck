@@ -2096,8 +2096,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get paneSelectProduct => 'Select a product to edit it.';
 
   @override
-  String get premiumBenefitOwnKey =>
-      'Use your own AI provider: Gemini, ChatGPT, Claude and more';
+  String get premiumBenefitOwnKey => 'Use your own AI provider';
 
   @override
   String get premiumBenefitPrivate =>

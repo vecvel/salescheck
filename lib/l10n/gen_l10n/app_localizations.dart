@@ -3794,7 +3794,7 @@ abstract class AppLocalizations {
   /// No description provided for @premiumBenefitOwnKey.
   ///
   /// In en, this message translates to:
-  /// **'Use your own AI provider: Gemini, ChatGPT, Claude and more'**
+  /// **'Use your own AI provider'**
   String get premiumBenefitOwnKey;
 
   /// No description provided for @premiumBenefitPrivate.

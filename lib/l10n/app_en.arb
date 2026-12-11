@@ -1221,7 +1221,7 @@
   "paneSelectSale": "Select a sale to see its details.",
   "paneSelectCustomer": "Select a customer to see their sales and dues.",
   "paneSelectProduct": "Select a product to edit it.",
-  "premiumBenefitOwnKey": "Use your own AI provider: Gemini, ChatGPT, Claude and more",
+  "premiumBenefitOwnKey": "Use your own AI provider",
   "premiumBenefitPrivate": "Your key stays on this device. Chats go straight to your provider.",
   "assistantPremiumRequired": "AI chat is part of Salescheck Premium.",
   "aiChatTitle": "AI chat",

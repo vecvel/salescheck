@@ -613,7 +613,7 @@
   "paneSelectSale": "বিবরণ দেখতে একটি বিক্রি বেছে নিন।",
   "paneSelectCustomer": "বিক্রি ও বকেয়া দেখতে একজন গ্রাহক বেছে নিন।",
   "paneSelectProduct": "সম্পাদনা করতে একটি পণ্য বেছে নিন।",
-  "premiumBenefitOwnKey": "নিজের AI প্রোভাইডার ব্যবহার করুন: Gemini, ChatGPT, Claude এবং আরও",
+  "premiumBenefitOwnKey": "নিজের AI প্রোভাইডার ব্যবহার করুন",
   "premiumBenefitPrivate": "আপনার key এই ডিভাইসেই থাকে। চ্যাট সরাসরি আপনার প্রোভাইডারের কাছে যায়।",
   "assistantPremiumRequired": "AI চ্যাট Salescheck Premium-এর অংশ।",
   "aiChatTitle": "AI চ্যাট",

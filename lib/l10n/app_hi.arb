@@ -613,7 +613,7 @@
   "paneSelectSale": "विवरण देखने के लिए कोई बिक्री चुनें।",
   "paneSelectCustomer": "बिक्री और बकाया देखने के लिए कोई ग्राहक चुनें।",
   "paneSelectProduct": "बदलने के लिए कोई उत्पाद चुनें।",
-  "premiumBenefitOwnKey": "अपना AI प्रोवाइडर इस्तेमाल करें: Gemini, ChatGPT, Claude और भी",
+  "premiumBenefitOwnKey": "अपना AI प्रोवाइडर इस्तेमाल करें",
   "premiumBenefitPrivate": "आपकी key इसी डिवाइस पर रहती है। चैट सीधे आपके प्रोवाइडर को जाती है।",
   "assistantPremiumRequired": "AI चैट Salescheck Premium का हिस्सा है।",
   "aiChatTitle": "AI चैट",

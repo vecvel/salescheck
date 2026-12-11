@@ -7,7 +7,7 @@ Whether you run a retail shop, a home business, or provide services, Salescheck 
 Key Features:
 
 - AI chat (Premium): Ask "How much did I sell today?" or "Who owes me money?" by typing or speaking, in English, Hindi, Bengali or Assamese. It can add sales, customers and payments, and nothing changes until you tap Confirm.
-- Salescheck Premium (optional): AI chat that works with your own AI provider (Gemini, ChatGPT, Claude and more), a monthly or yearly subscription. Your key stays on your device and chats go straight to your provider. Everything else stays free.
+- Salescheck Premium (optional): AI chat with your own AI provider, a monthly or yearly subscription. Your key stays on your device and chats go straight to your provider. Everything else stays free.
 - Instant Sales Entry: Record a sale in seconds. Add product names, buying prices, selling prices, and even attach photos of receipts.
 - Automated Profit Tracking: See exactly how much you’re making. Our real-time profit/loss indicator shows your margins on every single transaction.
 - Customer Credit Manager: Easily track "Pay Later" sales. Manage customer ledgers, see who owes you money, and send professional payment reminders directly from the app.
